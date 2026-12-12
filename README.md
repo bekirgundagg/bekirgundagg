@@ -1,25 +1,44 @@
 # Bekir Gündağ
 
-**Computer Engineering student at Istanbul Bilgi University** · he/him
+**Computer vision · Python · Web systems**
 
-I build Python projects around machine learning and data, and web apps that bring information from multiple services into one place.
+Computer Engineering student at Istanbul Bilgi University · he/him
 
-[Connect on LinkedIn](https://www.linkedin.com/in/bekirgundag/)
+[LinkedIn](https://www.linkedin.com/in/bekirgundag/) · [All repositories](https://github.com/bekirgundagg?tab=repositories)
 
-## Selected projects
+[![Explore the image retrieval experiments. A lime trace connects a bird photograph and satellite imagery across a dark field.](assets/profile-banner.jpg)](https://github.com/bekirgundagg/Text-Based-Image-Retrieval-Using-Deep-Learning/tree/main/Text-Based-Image-Retrieval-Using-Deep-Learning)
 
-### [Image–Text Retrieval](https://github.com/bekirgundagg/Text-Based-Image-Retrieval-Using-Deep-Learning/tree/main/Text-Based-Image-Retrieval-Using-Deep-Learning)
+## Explore my projects
 
-A team project comparing CLIP, SigLIP, BLIP, and other models on text-to-image and image-to-text search across everyday photos, satellite imagery, and datasets of birds and flowers.
+<details open>
+<summary><strong>Image–Text Retrieval</strong> · Computer vision</summary>
 
-### [Flight Roster System](https://github.com/bekirgundagg/flight-roster-system-CMPE331-Project)
+[![From a text query to a shared embedding to ranked images. Open the experiment results.](assets/retrieval-flow.svg)](https://github.com/bekirgundagg/Text-Based-Image-Retrieval-Using-Deep-Learning/blob/main/Text-Based-Image-Retrieval-Using-Deep-Learning/results/unified_results.md)
 
-A Django and React dashboard that combines four APIs into flight rosters, crew and passenger views, and an interactive seat map.
+Our team compared CLIP, SigLIP, BLIP, and other models on search in both directions across six datasets of everyday photos, satellite imagery, birds, and flowers.
 
-### [Dry Bean Classification](https://github.com/bekirgundagg/dry-bean-classification)
+[Browse experiments](https://github.com/bekirgundagg/Text-Based-Image-Retrieval-Using-Deep-Learning/tree/main/Text-Based-Image-Retrieval-Using-Deep-Learning) · [Compare results](https://github.com/bekirgundagg/Text-Based-Image-Retrieval-Using-Deep-Learning/blob/main/Text-Based-Image-Retrieval-Using-Deep-Learning/results/unified_results.md) · [Open the demo notebook](https://github.com/bekirgundagg/Text-Based-Image-Retrieval-Using-Deep-Learning/blob/main/Text-Based-Image-Retrieval-Using-Deep-Learning/person_c_demo.ipynb)
 
-A PyTorch classifier that uses tabular measurements to identify dry bean varieties, with feature scaling and a multilayer neural network.
+</details>
 
-## Beyond the code
+<details>
+<summary><strong>Flight Roster System</strong> · Django / React</summary>
 
-I'm open to collaborating on Python, data analysis, and game development projects. I also enjoy video editing and visual storytelling.
+A dashboard for a fictional airline that combines four APIs into crew schedules, passenger rosters, and an interactive seat map.
+
+[View the project](https://github.com/bekirgundagg/flight-roster-system-CMPE331-Project) · [Explore the React frontend](https://github.com/bekirgundagg/flight-roster-system-CMPE331-Project/tree/main/src)
+
+</details>
+
+<details>
+<summary><strong>Dry Bean Classification</strong> · PyTorch</summary>
+
+A classifier that identifies dry bean varieties from tabular measurements using feature scaling and a multilayer neural network.
+
+[View the project](https://github.com/bekirgundagg/dry-bean-classification) · [Read the model code](https://github.com/bekirgundagg/dry-bean-classification/blob/main/model.py)
+
+</details>
+
+## Outside these projects
+
+I enjoy video editing and visual storytelling. I’m open to collaborating on Python, data analysis, and game development projects.

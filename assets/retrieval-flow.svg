@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="110" viewBox="0 0 720 110" role="img" aria-labelledby="title desc">
+  <title id="title">How text-to-image retrieval works</title>
+  <desc id="desc">A text query is represented as a shared embedding, then matched to a ranked gallery of images.</desc>
+  <style>
+    .pulse {
+      opacity: 0;
+      animation: travel 1s ease-out both;
+    }
+    .second {
+      animation-delay: 0.9s;
+    }
+    @keyframes travel {
+      0% { opacity: 0; transform: translateX(0); }
+      20% { opacity: 1; }
+      80% { opacity: 1; }
+      100% { opacity: 0; transform: translateX(30px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse { animation: none; }
+    }
+  </style>
+  <rect width="720" height="110" rx="14" fill="#071b27"/>
+  <g fill="#102d38" stroke="#2b5660" stroke-width="1.25">
+    <rect x="20" y="23" width="188" height="64" rx="8"/>
+    <rect x="266" y="23" width="188" height="64" rx="8"/>
+    <rect x="512" y="23" width="188" height="64" rx="8"/>
+  </g>
+  <g fill="none" stroke="#7bbfae" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M219 55h36m-7-7 7 7-7 7"/>
+    <path d="M465 55h36m-7-7 7 7-7 7"/>
+  </g>
+  <g fill="#c7fd68">
+    <circle class="pulse" cx="219" cy="55" r="3.5"/>
+    <circle class="pulse second" cx="465" cy="55" r="3.5"/>
+  </g>
+  <g fill="#d8fcef" text-anchor="middle" dominant-baseline="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650">
+    <text x="114" y="56">Text query</text>
+    <text x="360" y="56">Shared embedding</text>
+    <text x="606" y="56">Ranked images</text>
+  </g>
+</svg>
