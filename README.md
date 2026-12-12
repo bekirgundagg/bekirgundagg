@@ -41,6 +41,10 @@ A classifier that identifies dry bean varieties from tabular measurements using 
 
 </details>
 
+## GitHub activity
+
+![Public GitHub metrics as of 12 December 2026. Language breakdown, recent public activity, issue and pull-request totals, and featured repositories.](assets/github-metrics.svg)
+
 ## Outside these projects
 
 I enjoy video editing and visual storytelling. I’m open to collaborating on Python, data analysis, and game development projects.

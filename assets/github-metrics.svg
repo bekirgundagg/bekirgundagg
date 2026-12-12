@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="731" viewBox="0 0 640 731" role="img" aria-labelledby="title details">
+  <title id="title">Bekir Gündağ’s public GitHub metrics</title>
+  <desc id="details">Public data on 12 December 2026. Python makes up 74.0% of tracked code bytes. 2 pull requests merged. Includes recent activity and three featured repositories.</desc>
+  <defs>
+    <clipPath id="languages-bar"><rect x="35" y="113" width="570" height="11" rx="5.5"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; fill: #e5f3f5; }
+    .title { font-size: 25px; font-weight: 650; }
+    .heading { font-size: 21px; font-weight: 650; }
+    .value, .muted { font-size: 19px; }
+    .muted { fill: #a4bcc3; }
+    .date { font-size: 17px; fill: #a4bcc3; }
+    .end { text-anchor: end; }
+  </style>
+  <rect width="640" height="731" rx="18" fill="#0b2029"/>
+  <path d="M35 69h570 M35 299h570 M35 460h570 M35 565h570" fill="none" stroke="#28434b"/>
+  <text x="35" y="49" class="title">GitHub metrics</text>
+  <text x="604" y="49" class="end date">12 Dec 2026</text>
+  <text x="35" y="101" class="heading">Languages</text>
+  <g clip-path="url(#languages-bar)">
+    <rect x="35.00" y="113" width="421.65" height="11" fill="#8bdccc"/>
+    <rect x="456.65" y="113" width="58.74" height="11" fill="#b4e785"/>
+    <rect x="515.39" y="113" width="29.42" height="11" fill="#adbef8"/>
+    <rect x="544.81" y="113" width="27.21" height="11" fill="#f4ce80"/>
+    <rect x="572.02" y="113" width="32.98" height="11" fill="#557683"/>
+  </g>
+  <circle cx="44" cy="149" r="5.5" fill="#8bdccc"/>
+  <text x="63" y="155" class="value">Python</text>
+  <text x="604" y="155" class="end muted">74.0%</text>
+  <circle cx="44" cy="180" r="5.5" fill="#b4e785"/>
+  <text x="63" y="186" class="value">JavaScript</text>
+  <text x="604" y="186" class="end muted">10.3%</text>
+  <circle cx="44" cy="211" r="5.5" fill="#adbef8"/>
+  <text x="63" y="217" class="value">Java</text>
+  <text x="604" y="217" class="end muted">5.2%</text>
+  <circle cx="44" cy="242" r="5.5" fill="#f4ce80"/>
+  <text x="63" y="248" class="value">Jupyter Notebook</text>
+  <text x="604" y="248" class="end muted">4.8%</text>
+  <circle cx="44" cy="273" r="5.5" fill="#557683"/>
+  <text x="63" y="279" class="value">Other</text>
+  <text x="604" y="279" class="end muted">5.8%</text>
+  <text x="35" y="332" class="heading">Recent public activity</text>
+  <text x="35" y="362" class="muted">Push</text>
+  <text x="123" y="362" class="value">Image–Text Retrieval</text>
+  <text x="604" y="362" class="end muted">6 Dec</text>
+  <text x="35" y="395" class="muted">Push</text>
+  <text x="123" y="395" class="value">Image–Text Retrieval</text>
+  <text x="604" y="395" class="end muted">5 Dec</text>
+  <text x="35" y="428" class="muted">Push</text>
+  <text x="123" y="428" class="value">Image–Text Retrieval</text>
+  <text x="604" y="428" class="end muted">1 Dec</text>
+  <text x="35" y="493" class="heading">Issues and pull requests</text>
+  <text x="35" y="523" class="value">Issues</text>
+  <text x="604" y="523" class="end muted">0 open · 0 closed</text>
+  <text x="35" y="549" class="value">Pull requests</text>
+  <text x="604" y="549" class="end muted">0 open · 2 merged</text>
+  <text x="35" y="598" class="heading">Featured repositories</text>
+  <text x="35" y="628" class="value">Image–Text Retrieval</text>
+  <text x="604" y="628" class="end muted">Python</text>
+  <text x="35" y="660" class="value">Flight Roster System</text>
+  <text x="604" y="660" class="end muted">Python</text>
+  <text x="35" y="692" class="value">Dry Bean Classification</text>
+  <text x="604" y="692" class="end muted">Python</text>
+</svg>
