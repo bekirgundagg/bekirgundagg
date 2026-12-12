@@ -6,7 +6,9 @@ Computer Engineering student at Istanbul Bilgi University · he/him
 
 [LinkedIn](https://www.linkedin.com/in/bekirgundag/) · [All repositories](https://github.com/bekirgundagg?tab=repositories)
 
-[![Explore the image retrieval experiments. A lime trace connects a bird photograph and satellite imagery across a dark field.](assets/profile-banner.jpg)](https://github.com/bekirgundagg/Text-Based-Image-Retrieval-Using-Deep-Learning/tree/main/Text-Based-Image-Retrieval-Using-Deep-Learning)
+## Senior project · Active Debris Removal
+
+My senior project explores how multiple spacecraft could coordinate missions to visit orbital debris. I’m using deep reinforcement learning in simulation to study how fuel and mission-time limits affect rendezvous planning.
 
 ## Explore my projects
 
